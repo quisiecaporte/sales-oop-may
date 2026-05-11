@@ -18,3 +18,6 @@
 
         $user->login($username, $password);
     }
+
+
+// This is from github code - main branch
